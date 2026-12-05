@@ -1,0 +1,5 @@
+en:
+  errors:
+    messages:
+      email_reputation_blocked: "can't be used to sign up. Please use a different email address"
+      email_reputation_unavailable: "couldn't be verified. Please try again"
