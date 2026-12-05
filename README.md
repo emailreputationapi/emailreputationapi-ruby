@@ -1,3 +1,7 @@
+<p align="center">
+  <a href="https://emailreputationapi.com"><img src="art/era-mark.png" alt="EmailReputationAPI" width="120" height="120"></a>
+</p>
+
 # EmailReputationAPI for Ruby and Rails
 
 [EmailReputationAPI](https://emailreputationapi.com) helps you turn away bot signups that use disposable, remailer and anonymizing email services. It checks each address against a shared, crowd-sourced list: when one member reports a bot domain and our team confirms it, every member blocks it.
